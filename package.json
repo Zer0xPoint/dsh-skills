@@ -1,0 +1,44 @@
+{
+  "name": "dsh-skills",
+  "version": "0.1.0",
+  "description": "DSH skill bundle: grill-dsh (DSH-native grilling via structured ask_user_question rounds) and grill-with-docs (grilling that also writes a project glossary and ADRs as decisions land).",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "skills/",
+    "README.md",
+    "README.zh-CN.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "skill",
+    "grill",
+    "grilling",
+    "adr",
+    "glossary",
+    "domain-modeling",
+    "拷问"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Zer0xPoint/dsh-skills.git"
+  },
+  "license": "MIT",
+  "author": "Zer0xPoint",
+  "peerDependencies": {
+    "@deepseek-ai/dsh-skill-filesystem": ">=0.1.0-rc.6 <0.3.0 || >=0.3.0-0 <0.4.0"
+  }
+}
